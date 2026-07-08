@@ -70,7 +70,7 @@ AI初心者が安心して申し込みを検討できるよう、学習ステッ
 ## Tech Stack
 
 | Area | Tools / Technologies |
-| --- | --- |
+|---|---|
 | Frontend | Next.js, TypeScript, Tailwind CSS |
 | Backend / Database | Supabase |
 | Deployment | Vercel |
